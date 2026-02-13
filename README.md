@@ -1,8 +1,38 @@
-## Lagerhanterare för en webshop
+# Lagerhanterare
 
-- Lagerhanteraren ska vara kodad i python. Det ska vara ett konsol program som man kan öppna upp och se alla produkter. Man ska kunna navigera via terminalen för att hoppa in på respektive produkt där man kan inspektera lagersaldo, pris och beskrivning. Man ska kunna ändra allt från cli programment dvs lagersaldo, ta bort eller lägga till produkter.
+Ett terminalbaserat lagerhanteringssystem byggt i **Python** for att hålla koll på produkter i en gaming-webshop.
 
-- Data filen ska vara en simpel csv fil som editeras från lagerhanterarens cli. Fält som ska vara med titel, ett id, description, ugångs pris, inköps pris och total % på avans samt lagersaldo.
+## Vad gör programmet?
 
-- Webshop
-  pens produkter ska vara gaming inriktade hårvaror. Som ex ps5, xbox, hand kontroller till respektive, tangentbord, mus, gaming datorer, grafikkort etc. De ska vara realistiska och finnas på marknaden med ungefärligt marknads pris.
+Programmet körs direkt i terminalen och låter dig hantera ett helt produktlager utan att behöva öppna nån webbsida eller databas. Allt sker via en smidig meny i terminalen med färgkodad output så det faktiskt är nice att använda.
+
+Du kan:
+- **Se alla produkter** i en snygg tabell med pris och lagersaldo
+- **Söka** efter produkter på namn
+- **Kolla detaljer** på en specifik produkt (inköpspris, utgångspris, marginal, lagersaldo osv)
+- **Lägga till** nya produkter
+- **Ändra** lagersaldo, pris eller beskrivning på befintliga produkter
+- **Ta bort** produkter
+
+## Teknik
+
+| Vad | Hur |
+|-----|-----|
+| Språk | Python 3 |
+| Data | CSV-fil (`produkter.csv`) |
+| UI | ANSI-färger i terminalen |
+| Beroenden | Inga externa - bara Python standardbibliotek (`csv`, `os`, `sys`) |
+
+Datan sparas i en enkel CSV-fil som programmet läser och skriver till. Inga databaser, inga servrar, inga dependencies att installera. Bara ren Python.
+
+## Kör igång
+
+```bash
+python main.py
+```
+
+Det är allt. Menyn guidar dig resten av vägen.
+
+## Produkterna
+
+Lagret är laddat med gaming-hårdvara som finns på riktigt - konsoler, kontroller, möss, tangentbord, grafikkort, headsets och mer. Priserna är baserade på ungefärliga marknadspriser i SEK.
